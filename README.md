@@ -13,8 +13,7 @@ The project includes:
 
 ---
 
-## Project Details *(Please Fill In)*
-
+## Project Details 
 - **Author:** Ungureanu Teodor-Andrei
 - **University / Faculty:** University Politehnica Timisoara - AC
 - **Course:** Algoritmi Paraleli si Distribuiti
@@ -33,6 +32,6 @@ TODO
 ## Team
 
 - Ungureanu Teodor-Andrei - CUDA: N-Queens
-- Guran-Busoi Emanuel - 
-- Bente Rares - 
+- Guran-Busoi Emanuel - MPI
+- Bente Rares - POSIX
 - ???
