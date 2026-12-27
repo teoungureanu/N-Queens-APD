@@ -12,7 +12,7 @@ static unsigned long long backtrack(uint32_t cols, uint32_t diag1, uint32_t diag
     uint32_t available = all_cols & ~(cols | diag1 | diag2);
 
     while (available != 0U) {
-        /* Isolate lowest set bit (portable unsigned two's complement). */
+        // isolate lowest set bit
         uint32_t bit = available & (~available + 1U);
         available ^= bit;
 
