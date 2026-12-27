@@ -32,6 +32,6 @@ TODO
 ## Team
 
 - Ungureanu Teodor-Andrei - CUDA: N-Queens
-- Guran-Busoi Emanuel - MPI
-- Bente Rares - POSIX
-- ???
+- Guran-Busoi Emanuel - MPI: Job Dispatcher
+- Bente Rares-Alexandru - POSIX: Matrix Multiplication
+- 4th member
