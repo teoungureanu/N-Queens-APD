@@ -30,9 +30,7 @@ int main(int argc, char *argv[]) {
     double elapsed_ms = (nqueens_now_sec() - t_start) * 1000.0;
 
     // format output according to cli flags
-    if (config.csv_output) {
-        printf("%s,%d,%llu,%.4f\n", nqueens_mode_name(config.mode), config.n, solutions, elapsed_ms);
-    } else if (config.show_time) {
+    if (config.show_time) {
         printf("N-Queens (%s) | N = %d | Solutions = %llu | Time = %.4f ms\n", nqueens_mode_name(config.mode), config.n, solutions, elapsed_ms);
     } else {
         printf("N-Queens (%s) | N = %d | Solutions = %llu\n", nqueens_mode_name(config.mode), config.n, solutions);

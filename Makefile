@@ -1,5 +1,4 @@
-# N-Queens CUDA Lab Project — Makefile
-# Supports Linux / WSL / MinGW (serial C target now; CUDA target added in Phase 2)
+# n-queens cuda lab project — makefile (linux / wsl)
 
 CC     ?= gcc
 NVCC   ?= nvcc

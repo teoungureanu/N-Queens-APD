@@ -10,7 +10,6 @@ typedef struct {
     int n;
     NQueensMode mode;
     int show_time;
-    int csv_output;
     int show_help;
 } NQueensConfig;
 

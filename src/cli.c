@@ -46,7 +46,6 @@ void nqueens_print_usage(const char *prog_name) {
     printf("  -m, --mode <mode>     solver mode: serial | cuda (default: serial)\n");
     printf("  -t, --time            show execution time (default)\n");
     printf("      --no-time         hide execution time\n");
-    printf("      --csv             output as csv: mode,n,solutions,time_ms\n");
     printf("  -h, --help            show this help message\n");
 }
 
@@ -55,7 +54,6 @@ int nqueens_parse_args(int argc, char *argv[], NQueensConfig *config) {
     config->n = 8;
     config->mode = NQUEENS_MODE_SERIAL;
     config->show_time = 1;
-    config->csv_output = 0;
     config->show_help = 0;
 
     int positional_n_set = 0;
@@ -93,8 +91,6 @@ int nqueens_parse_args(int argc, char *argv[], NQueensConfig *config) {
             config->show_time = 1;
         } else if (strcmp(arg, "--no-time") == 0) {
             config->show_time = 0;
-        } else if (strcmp(arg, "--csv") == 0) {
-            config->csv_output = 1;
         } else if (arg[0] == '-') {
             fprintf(stderr, "Error: unknown option '%s'.\n", arg);
             return -1;
